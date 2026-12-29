@@ -73,3 +73,7 @@ Rode `git pull` e o instalador de novo. As suas anotações em `referencias/apre
 ## Desinstalar
 
 Apague `~/.claude/skills/criar-site`, `~/.claude/agents/site-pesquisador.md` e `~/.claude/agents/site-revisor.md`.
+
+## Licença
+
+[MIT](LICENSE): pode usar, copiar, modificar e distribuir, mantendo o aviso de licença.
