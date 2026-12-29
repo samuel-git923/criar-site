@@ -1,0 +1,8 @@
+.raiz { position: relative; width: 1px; height: 1px; overflow: hidden; }
+.cursor { position: fixed; left: 0; top: 0; width: 0; height: 0; z-index: 2147483000; --cursor-cor: #ffffff; --cursor-traco: #111111; --cursor-halo: rgba(255, 255, 255, .8); pointer-events: none; opacity: 0; transition: opacity .25s; }
+.cursor[data-on] { opacity: 1; }
+.ponta { position: absolute; width: 26px; height: 26px; left: 0; top: 0; transform-origin: 0 0; overflow: visible; will-change: transform; }
+.halo { position: absolute; left: 0; top: 0; }
+.halo::before { content: ""; position: absolute; left: -26px; top: -26px; width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid var(--cursor-halo); box-shadow: 0 0 26px rgba(255, 255, 255, .3); mix-blend-mode: difference; transition: transform .4s cubic-bezier(.34, 1.6, .5, 1), background .3s; }
+.cursor[data-link] .halo::before { transform: scale(1.7); background: rgba(255, 255, 255, .16); }
+.cursor[data-aperta] .halo::before { transform: scale(.7); }
